@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:29:51.125019Z",
+  "updated_at": "2026-12-19T07:11:19.404398Z",
   "location": {
     "name": "Lommedalen",
     "latitude": 59.95,
@@ -7,16 +7,16 @@
     "yr_location_id": "1-72662"
   },
   "sun_times": {
-    "sunrise": "2026-12-18T08:17:21+00:00",
-    "sunset": "2026-12-18T14:12:02+00:00",
-    "solar_noon": "2026-12-18T11:14:42+00:00",
-    "day_length": 21281,
-    "civil_twilight_begin": "2026-12-18T07:20:05+00:00",
-    "civil_twilight_end": "2026-12-18T15:09:18+00:00",
-    "nautical_twilight_begin": "2026-12-18T06:23:24+00:00",
-    "nautical_twilight_end": "2026-12-18T16:05:59+00:00",
-    "astronomical_twilight_begin": "2026-12-18T05:31:58+00:00",
-    "astronomical_twilight_end": "2026-12-18T16:57:25+00:00"
+    "sunrise": "2026-12-19T08:18:06+00:00",
+    "sunset": "2026-12-19T14:12:16+00:00",
+    "solar_noon": "2026-12-19T11:15:11+00:00",
+    "day_length": 21250,
+    "civil_twilight_begin": "2026-12-19T07:20:47+00:00",
+    "civil_twilight_end": "2026-12-19T15:09:35+00:00",
+    "nautical_twilight_begin": "2026-12-19T06:24:04+00:00",
+    "nautical_twilight_end": "2026-12-19T16:06:18+00:00",
+    "astronomical_twilight_begin": "2026-12-19T05:32:38+00:00",
+    "astronomical_twilight_end": "2026-12-19T16:57:45+00:00"
   },
   "dark_hours": {
     "start_hour": 17,
